@@ -1,0 +1,17 @@
+scenario,kind,destination,kb
+routine,transfer,ward,90
+backup,transfer,backup,1800
+unknown,transfer,external,40
+burst,failed_login,,0
+burst,failed_login,,0
+burst,failed_login,,0
+burst,failed_login,,0
+large,transfer,ward,1600
+retry,failed_login,,0
+retry,failed_login,,0
+retry,login_ok,,0
+retry,failed_login,,0
+retry,failed_login,,0
+split,transfer,ward,800
+split,transfer,ward,800
+export,transfer,external,2200
